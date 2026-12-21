@@ -5,8 +5,8 @@
 #t{top:14px;left:14px}#t h1{margin:0;font-size:18px;letter-spacing:.08em}#t small{opacity:.6}
 #leg{top:14px;right:14px;display:flex;flex-direction:column;gap:4px}#leg label{display:flex;align-items:center;gap:8px;cursor:pointer}
 #leg i{width:12px;height:12px;border-radius:3px;display:inline-block;border:1px solid #f2ebdf88}
-#ctl{bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:18px;align-items:center}
-#svg{background:#9c2a23;color:#f2ebdf;border:0;border-radius:6px;padding:6px 12px;font:inherit;cursor:pointer}#svg:disabled{opacity:.5}#ctl input{width:200px;accent-color:#9c2a23}#leg input,#ctl label input{accent-color:#9c2a23}#load{position:fixed;inset:0;display:grid;place-items:center;font-size:18px;letter-spacing:.2em}</style></head><body>
+#ctl{bottom:14px;left:14px;right:14px;width:fit-content;max-width:calc(100% - 54px);margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;align-items:center}#ctl span{display:flex;align-items:center;gap:8px;white-space:nowrap}
+#svg{background:#9c2a23;color:#f2ebdf;border:0;border-radius:6px;padding:6px 12px;font:inherit;cursor:pointer}#svg:disabled{opacity:.5}#ctl input{width:200px;accent-color:#9c2a23}#leg input,#ctl label input{accent-color:#9c2a23}#load{position:fixed;inset:0;display:grid;place-items:center;font-size:18px;letter-spacing:.2em}#ctl label{display:flex;align-items:center;gap:6px;white-space:nowrap}#ctl label input{width:auto}@media(max-width:1100px){#ctl{width:auto;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}#ctl span{min-width:0}#ctl input[type=range]{flex:1;width:auto;min-width:0}}@media(max-width:520px){body{font-size:12px}.p{padding:8px 10px}#t{top:8px;left:8px}#t h1{font-size:14px}#t small{display:block;max-width:12em}#leg{top:8px;right:8px;gap:1px}#leg label{gap:5px}#ctl{bottom:8px;left:8px;right:8px;gap:4px}}</style></head><body>
 <canvas id="c"></canvas><div id="load">載入龍山寺模型…</div>
 <div class="p" id="t"><h1>艋舺龍山寺・爆炸圖</h1><small>拖曳旋轉・滾輪縮放・右鍵平移</small></div>
 <div class="p" id="leg"></div>
